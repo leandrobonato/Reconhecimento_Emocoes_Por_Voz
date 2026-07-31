@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Projeto: datasets baixados (arquivos grandes, reproduzíveis via
+# src/download_data.py e src/preprocess.py — não versionar)
+data/raw/
+data/processed/
+
+# Modelos treinados (checkpoints grandes)
+models/*.pt
+models/*.pth
+
+# Claude Code
+.claude/

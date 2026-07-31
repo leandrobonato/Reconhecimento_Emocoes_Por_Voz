@@ -1,0 +1,9 @@
+torch>=2.0
+soundfile>=0.12
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+gradio>=4.0
+huggingface_hub>=0.20
+requests>=2.31
+tqdm>=4.66

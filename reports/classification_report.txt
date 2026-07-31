@@ -1,0 +1,12 @@
+              precision     recall   f1-score    support
+
+      neutro     0.8676     0.9365     0.9008         63
+     alegria     0.7857     0.8730     0.8271         63
+    tristeza     0.9057     0.7619     0.8276         63
+       raiva     0.9032     0.8889     0.8960         63
+        medo     0.7808     0.9048     0.8382         63
+    surpresa     1.0000     0.8254     0.9043         63
+
+    accuracy                           0.8651        378
+   macro avg     0.8738     0.8651     0.8657        378
+weighted avg     0.8738     0.8651     0.8657        378
